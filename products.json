@@ -1,0 +1,147 @@
+{
+  "nozzles": {
+    "name": "Nozzles",
+    "products": [
+      {
+        "id": "atlas",
+        "name": "Atlas N150",
+        "src": "N150_web_2.glb",
+        "orientation": "0deg 0deg 90deg",
+        "cameraOrbit": "90deg 75deg auto"
+      },
+      {
+        "id": "atlas-n800",
+        "name": "Atlas N800",
+        "src": "models/nozzles/atlas-n800-v2.glb",
+        "orientation": "0deg 0deg 0deg",
+        "cameraOrbit": "0deg 75deg auto"
+      },
+      {
+        "id": "atticus-1200",
+        "name": "Atticus 1200",
+        "src": "models/nozzles/atticus-1200.glb",
+        "orientation": "0deg 0deg 0deg",
+        "cameraOrbit": "0deg 75deg auto"
+      },
+      {
+        "id": "pitboss",
+        "name": "PitBoss",
+        "src": "PitBoss_150_Visor_3D.glb",
+        "orientation": "0deg 90deg 0deg",
+        "cameraOrbit": "0deg 75deg auto"
+      },
+      {
+        "id": "sureloc-150",
+        "name": "SureLoc 150",
+        "src": "SureLoc150_Web_3D.glb",
+        "orientation": "0deg 0deg 0deg",
+        "cameraOrbit": "90deg 75deg auto"
+      },
+      {
+        "id": "sureloc-1000",
+        "name": "SureLoc 1000",
+        "src": "SureLoc1000_WEB_3D.glb",
+        "orientation": "180deg 0deg 0deg",
+        "cameraOrbit": "90deg 75deg auto"
+      }
+    ]
+  },
+  "check-valves": {
+    "name": "Check valves",
+    "products": [
+      {
+        "id": "r800cv",
+        "name": "R800CV",
+        "src": "models/check-valves/r800cv.glb",
+        "orientation": "0deg 0deg 0deg"
+      }
+    ]
+  },
+  "receivers": {
+    "name": "Receivers",
+    "products": [
+      {
+        "id": "r150s",
+        "name": "R150S",
+        "src": "models/receivers/r150s.glb",
+        "orientation": "0deg 0deg 0deg"
+      }
+    ]
+  },
+  "vents": {
+    "name": "Fuel Vents",
+    "products": [
+      {
+        "id": "v150f",
+        "name": "V150F \u00b7 Filtered Fuel Vent",
+        "src": "models/vents/v150f.glb",
+        "orientation": "0deg 0deg 0deg"
+      },
+      {
+        "id": "v150",
+        "name": "V150 \u00b7 Standard Fuel Vent",
+        "src": "models/vents/v150.glb",
+        "orientation": "0deg 0deg 0deg"
+      }
+    ]
+  },
+  "pressureless": {
+    "name": "Pressureless",
+    "products": [
+      {
+        "id": "pla1000-m-vlce",
+        "name": "PLA1000-M VLCE",
+        "src": "models/pressureless/pla1000-m-vlce.glb",
+        "orientation": "0deg 0deg 0deg"
+      },
+      {
+        "id": "pla1000-m-sv",
+        "name": "PLA1000-M SV",
+        "src": "models/pressureless/pla1000-m-sv.glb",
+        "orientation": "0deg 0deg 0deg"
+      },
+      {
+        "id": "pla86",
+        "name": "PLA86",
+        "src": "models/pressureless/pla86.glb",
+        "orientation": "0deg 0deg 0deg"
+      },
+      {
+        "id": "pla80",
+        "name": "PLA80",
+        "src": "models/pressureless/pla80.glb",
+        "orientation": "0deg 0deg 0deg"
+      }
+    ]
+  },
+  "pressureless-systems": {
+    "name": "Pressureless systems",
+    "products": [
+      {
+        "id": "pressureless-system-v2",
+        "name": "Pressureless system \u00b7 PLA1000",
+        "src": "models/pressureless-systems/system-v2.glb",
+        "orientation": "0deg 0deg 0deg"
+      },
+      {
+        "id": "pressureless-system-pla80-v2",
+        "name": "Pressureless system \u00b7 PLA80",
+        "src": "models/pressureless-systems/system-pla80-v2.glb",
+        "orientation": "0deg 0deg 0deg",
+        "cameraOrbit": "25deg 75deg auto"
+      }
+    ]
+  },
+  "couplers": {
+    "name": "Couplers",
+    "products": [
+      {
+        "id": "sb100",
+        "name": "SB100 Service Box",
+        "src": "models/couplers/sb100.glb",
+        "orientation": "0deg 0deg 0deg",
+        "cameraOrbit": "180deg 75deg auto"
+      }
+    ]
+  }
+}
