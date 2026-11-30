@@ -43,16 +43,13 @@
           ar-scale="fixed"
           shadow-intensity="1"
           xr-environment
-        ><span slot="ar-button"></span></model-viewer>
+        >
+          <button id="launch-ar" class="ar-button" type="button" slot="ar-button" disabled>
+            Preparing AR…
+          </button>
+        </model-viewer>
 
-        <button id="launch-ar" class="ar-button" type="button" disabled>
-          Preparing AR…
-        </button>
-
-        <p id="fallback" class="fallback" role="status" hidden>
-          Augmented reality is not supported on this device. Open this page in Safari on a
-          compatible iPhone or Chrome on an ARCore-compatible Android phone.
-        </p>
+        <p id="fallback" class="fallback" role="status" hidden></p>
       </section>
     </main>
 
