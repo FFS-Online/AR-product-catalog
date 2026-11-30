@@ -3,6 +3,7 @@ const launchButton = document.querySelector('#launch-ar');
 const fallback = document.querySelector('#fallback');
 const product = document.querySelector('#product');
 const title = document.querySelector('#title');
+const unsupportedMessage = 'Augmented reality is not supported on this device. You can explore the model in 3D here, or open this page on an AR-compatible phone.';
 let loaded = false;
 let initialCameraOrbit = '0deg 75deg auto';
 
@@ -21,6 +22,10 @@ model.addEventListener('load', () => {
   model.cameraOrbit = initialCameraOrbit;
   model.jumpCameraToGoal();
   loaded = true;
+  if (!model.canActivateAR && product.value !== 'r800cv') {
+    showMessage(unsupportedMessage);
+    return;
+  }
   launchButton.hidden = false;
   fallback.hidden = true;
   ready();
@@ -29,10 +34,14 @@ model.addEventListener('error', () => {
   loaded = false;
   showMessage('The 3D model could not be loaded. Check your connection and reload this page.');
 });
-launchButton.addEventListener('click', async (event) => {
-  // The slot controls visibility. Keep the custom handler as the only AR launcher.
-  event.stopPropagation();
+launchButton.addEventListener('click', async () => {
   if (!loaded) return;
+  if (!model.canActivateAR) {
+    fallback.textContent = unsupportedMessage;
+    fallback.hidden = false;
+    return;
+  }
+  fallback.hidden = true;
   launchButton.disabled = true;
   launchButton.textContent = 'Opening AR…';
   try {

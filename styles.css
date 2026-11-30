@@ -98,7 +98,8 @@
       }
 
       .ar-button {
-        min-height: 44px;
+        width: 100%;
+        min-height: 56px;
         padding: 14px 22px;
         border: 0;
         border-radius: 999px;
