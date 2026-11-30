@@ -60,6 +60,15 @@ async function initialize() {
     if (!response.ok) throw new Error('Catalog unavailable');
     const catalog = await response.json();
     const categoryId = new URLSearchParams(window.location.search).get('category') || 'nozzles';
+    const menu = document.querySelector('#category-menu');
+    for (const [id, entry] of Object.entries(catalog)) {
+      const link = document.createElement('a');
+      link.href = `?category=${encodeURIComponent(id)}`;
+      link.textContent = entry.name;
+      if (id === categoryId) link.setAttribute('aria-current', 'page');
+      menu.append(link);
+    }
+    menu.hidden = false;
     if (!Object.hasOwn(catalog, categoryId)) {
       title.textContent = 'Category not found';
       model.hidden = true;
